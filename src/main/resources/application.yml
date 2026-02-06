@@ -1,0 +1,57 @@
+spring:
+  application:
+    name: Composite-Service
+  cloud:
+    discovery:
+      enabled: true
+  main:
+    allow-bean-definition-overriding: true
+  data:
+    mongodb:
+      database: my_project_db
+      host: localhost
+  jackson:
+    time-zone: UTC
+    date-format: yyyy-MM-dd
+
+  # security:
+  #   oauth2:
+  #     resourceserver:
+  #       jwt:
+  #         issuer-uri: https://localhost:9000/auth/realms/province_settat
+  #         # wk-set-uri: ${spring.security.oauth2.resourceserver.jwt.issuer-uri}/protocol/openid-connect/certs
+
+# jwt:
+#   auth:
+#     converter:
+#       resource-id: my-project-client
+#       principle-attribute: preferred_username
+
+CONST:
+  ONE_SIGNAL_URL: https://onesignal.com/api/v1/notifications
+  API_KEY: os_v2_app_3dftxsnn5vd6jelge2lgzdbkdke2njgidfve2kvztofdolf3fdsnxkocji4vghgdr3jp6fe3du37mivz4zi6gwt5zfjydiqixl6z7bi
+
+server:
+  port: 8180
+
+springdoc:
+  swagger-ui:
+    path: /doc
+
+app:
+  eureka-port: 8761
+  eureka-server: localhost
+
+eureka:
+  client:
+    service-url:
+      defaultZone: "http://localhost:8761/eureka/"
+    initial-instance-info-replication-interval-seconds: 5
+    registry-fetch-interval-seconds: 5
+  instance:
+    lease-renewal-interval-in-seconds: 5
+    lease-expiration-duration-in-seconds: 5
+    prefer-ip-address: true
+    hostname: localhost
+
+debug: true

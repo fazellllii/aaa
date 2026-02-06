@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "name": "CONST",
+      "description": "Application constants"
+    },
+    {
+      "name": "app",
+      "description": "Application specific properties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "CONST.ONE_SIGNAL_URL",
+      "type": "java.lang.String",
+      "description": "OneSignal API URL for push notifications"
+    },
+    {
+      "name": "CONST.API_KEY",
+      "type": "java.lang.String",
+      "description": "OneSignal API key"
+    },
+    {
+      "name": "app.eureka-port",
+      "type": "java.lang.Integer",
+      "description": "Eureka server port"
+    },
+    {
+      "name": "app.eureka-server",
+      "type": "java.lang.String",
+      "description": "Eureka server hostname"
+    }
+  ]
+}
